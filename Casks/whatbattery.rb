@@ -1,6 +1,6 @@
 cask "whatbattery" do
-  version "1.7.0"
-  sha256 "e8f5043e4f22129bc95153f07df71a2614f01d69df98cfa7d5b403ed320ed0ca"
+  version "1.8.0"
+  sha256 "ee591b795446e5bb53f485ea6d1a633b176071b5998791d20bd0f7e2a30ad433"
 
   url "https://github.com/darrylmorley/whatbattery/releases/download/v#{version}/WhatBattery.zip"
   name "WhatBattery"
